@@ -1,0 +1,6 @@
+[Skippa's Cheats\Crash Bandicoot 3 E3 Proto Activation Key]
+Description = lol no more safe key
+Type = Gameshark
+Activation = StartFrame
+D0069F40 0000
+80069F40 0100

@@ -1,0 +1,118 @@
+[Skippa's Cheats\Super Sonic Mode]
+Description = Run Like Sonic The Hedgehog!
+Type = Gameshark
+Activation = StartFrame
+8003AE8C FFFF
+
+[Skippa's Cheats\Moon Shoes]
+Description = Hold Jump To Fly
+Type = Gameshark
+Activation = StartFrame
+D0065BCE FFFF
+8001F96A 1040
+D0065BCE BFFF
+8001F96A 1000
+
+[Skippa's Cheats\Endless]
+Description = As much time as you want
+Type = Gameshark
+Activation = StartFrame
+D403AE8D 0030
+8003AE8D 0000
+
+[Zen]
+Description = All POWERS
+Type = Gameshark
+Activation = EndFrame
+80069178 003F
+
+[Skippa's Cheats\99]
+Description = 99 Lives
+Type = Gameshark
+Activation = StartFrame
+D005BEEC F64C
+800B5D4C 6300
+D005BEEC F64C
+80068F58 6300
+
+[Skippa's Cheats\All Crystals & Gems]
+Description = Self Explanatory
+Type = Gameshark
+Activation = StartFrame
+8006912C FFFF
+8006912E FFFF
+80069130 FFFF
+80068FB0 FFFF
+80068FB2 FFFF
+80068FB4 FFFF
+80068FB6 FF00
+
+[Skippa's Cheats\Immortal]
+Description = Self Explanotory
+Type = Gameshark
+Activation = StartFrame
+8001E56A 1000
+
+[Skippa's Cheats\Cracked Open]
+Description = Gives All Secret Rooms!
+Type = Gameshark
+Activation = StartFrame
+80069132 FFFF
+
+[Skippa's Cheats\999 Wumpa Fruit]
+Type = Gameshark
+Activation = StartFrame
+80068F54 03E7
+
+[Skippa's Cheats\Angel Protecter]
+Description = Gives 2 Aku Aku's In The Warp Room.
+Type = Gameshark
+Activation = StartFrame
+80068F5C 0200
+
+[Skippa's Cheats\Glory Time]
+Description = Every Box Is A 3-Second Freeze Crate (Time Trials)
+Type = Gameshark
+Activation = StartFrame
+80038004 1DB4
+80038006 0C00
+800076D0 7100
+800076D2 3404
+800076D4 0104
+800076D6 AE44
+800076D8 0008
+800076DA 03E0
+800076DC 2021
+800076DE 0200
+
+[Skippa's Cheats\105]
+Description = 105% Completion (All Crystals, Gems, Relics, Powers & Secret Levels)
+Type = Gameshark
+Activation = StartFrame
+8006912C FFFF
+8006912E FFFF
+80069130 FFFF
+80069132 FFFF
+80068FB0 FFFF
+80068FB2 FFFF
+80068FB4 FFFF
+80068FB6 FF00
+800691B4 FFFF
+800691B6 FFFF
+800691B8 FFFF
+800691BA FFFF
+800691BC FFFF
+800691BE FFFF
+800691C0 FFFF
+800691C2 FFFF
+800691C4 FFFF
+80069178 003F
+
+[Skippa's Cheats\60 Frames-Per-Second (L2 = 60 FPS R2 = 30 FPS)]
+Description = No, Im Not Writing A Description
+Type = Gameshark
+Activation = StartFrame
+D0065BCE FEFF
+8003AE8C FFFF
+D0065BCE FDFF
+8003AE8C 0001
