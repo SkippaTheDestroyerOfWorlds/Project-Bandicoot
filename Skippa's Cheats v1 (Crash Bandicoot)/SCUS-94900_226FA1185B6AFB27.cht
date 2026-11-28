@@ -1,0 +1,78 @@
+[Skippa's Cheats\Stormy Ascent]
+Description = Adds Stormy Ascent
+Type = Gameshark
+Activation = StartFrame
+80061948 0021
+
+[Skippa's Cheats\Goldy Aku]
+Description = Always Have Golden Aku Aku Mask & Invincibility
+Type = Gameshark
+Activation = StartFrame
+800618F0 0300
+
+[Skippa's Cheats\99 Wump]
+Description = Gives 99 Wumpa Fruit
+Type = Gameshark
+Activation = StartFrame
+8006190C 6300
+
+[Skippa's Cheats\Mom, Im Full!]
+Description = Fills The Game
+Type = Gameshark
+Activation = StartFrame
+800619C FFFF
+800619E FFFF
+8006190 FFFF
+8006192 FFFF
+
+[Skippa's Cheats\MULTI-MOON JUMP (Hold Jump To Fly)]
+Description = I BELIEVE I CAN FLYYYYYYYYYYYYYY!!!!! AAAAAAAAAAAAA
+Type = Gameshark
+Activation = StartFrame
+E005E720 0040
+8001FA48 0000
+E105E720 0040
+8001FA48 0084
+
+[Skippa's Cheats\Super Sonic Mode]
+Description = Run Like Sonic The Hedgehog!
+Type = Gameshark
+Activation = StartFrame
+30052C3A 0014
+
+[Skippa's Cheats\Humpty Dumpty]
+Description = Jump High!
+Type = Gameshark
+Activation = StartFrame
+30052C4A 0014
+
+[Sicko Mode\MERDA!]
+Description = Delete All Enemys! 💀
+Type = Gameshark
+Activation = StartFrame
+E005E721 0011
+8001C5EA 2400
+E005E721 0041
+8001C5EA AC90
+
+[Skipp Cheats\Skip Death Animation]
+Description = no
+Type = Gameshark
+Activation = StartFrame
+D001756A 0C00
+8001756A 2400
+
+[Skipp Cheats\Start New Game With All Levels]
+Type = Gameshark
+Activation = StartFrame
+8002620C FFFF
+
+[Zen\100]
+Description = Gives 100%
+Type = Gameshark
+Activation = StartFrame
+8002620C FFFF
+8006198C FFFF
+8006198E FFFF
+80061990 FFFF
+80061992 FFFF
