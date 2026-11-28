@@ -1,0 +1,11 @@
+How To Import The Cheats
+Desktop: 1. Open DuckStation and launch your PS1 game.
+2. Click Cheats > Cheat Manager (confirm any prompt if one appears).
+3. Select Import... > From File... and choose your downloaded cheat file.
+4. Check the box next to the cheats you want under Ungrouped to enable them.
+5. Restart the game to confirm the cheats are active.
+Android Pocket: 1. Launch your game and open the in-game pause menu.
+2. Tap Patch Codes (confirm any warning prompt).
+3. Tap ADD > IMPORT FROM FILE and select your cheat file.
+4. Reopen Patch Codes, scroll to the bottom of the list, and toggle on your desired cheats.
+5. Restart the game if the cheats do not apply right away.
