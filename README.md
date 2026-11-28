@@ -1,2 +1,2 @@
 # Skippa-s-DuckStation-Cheats
-cheat lol
+READ put in cheats folder
