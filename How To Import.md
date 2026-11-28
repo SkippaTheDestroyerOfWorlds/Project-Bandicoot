@@ -1,5 +1,5 @@
 How To Import The Cheats
-Desktop: 1. Open DuckStation and launch your PS1 game.
+Desktop: 1. Open DuckStation and launch your PS1 game, and click on system (Make sure to disable fullscreen to click on system if you want to use full screen use it after you are done with your cheats)
 2. Click Cheats > Cheat Manager (confirm any prompt if one appears).
 3. Select Import... > From File... and choose your downloaded cheat file.
 4. Check the box next to the cheats you want under Ungrouped to enable them.
